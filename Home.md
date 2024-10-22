@@ -1,3 +1,3 @@
 Welcome to the minizalo wiki!
 
-Hello World!
+Hello World! Khai Bui
